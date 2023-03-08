@@ -1,4 +1,3 @@
-# API reference for available classes
 ## BinomialDist
 _class_ stats_visual.distribution.**BinomialDist**(_n: int, p: float_)  
 Binomial distribution class for plotting probability distribution and calculating probability mass function/ cumulative probability
