@@ -24,26 +24,24 @@ Plot the probability distribution for a binomial distribution
 &nbsp;  
 
 ```
-calc_pmf(k: int, plot: bool = True)
+plot_pmf(k: int)
 ```  
-Calculate the probability mass function for a binomial distribution and optionally plot the distribution  
+Plot the binomial distribution with the probability mass function at k highlighted    
 > **Parameters:**  
 > k (_int_): number of successes  
-> plot (_bool, optional_): If True, return a plot of the distribution with probability mass function at k highlighted. Defaults to True.  
 > **Returns:**  
-> _plotly.graph_objects.Figure or float_ - Plot of the distribution with probability mass function at k highlighted (plot is True) or probability mass function at k (plot is False)  
+> _plotly.graph_objects.Figure_ - Plot of the distribution with probability mass function at k highlighted  
 
 &nbsp;  
 
 ```
-calc_cum_p(k: int, plot: bool = True)
+plot_cum_p(k: int)
 ```    
-Calculate the cumulative probability for a binomial distribution and optionally plot the distribution  
+Plot the binomial distribution with the cumulative probability at k highlighted  
 > **Parameters:**  
-> k (_int_): number of successes  
-> plot (_bool, optional)_: If True, return a plot of the distribution with cumulative probability at k highlighted. Defaults to True.  
+> k (_int_): number of successes    
 > **Returns:**  
-> _plotly.graph_objects.Figure or float_ - Plot of the distribution with cumulative probability at k highlighted (plot is True) or cumulative probability at k (plot is False)  
+> _plotly.graph_objects.Figure_ - Plot of the distribution with cumulative probability at k highlighted  
   
 &nbsp; 
 
@@ -70,26 +68,24 @@ Plot the probability distribution for a Poisson distribution
 &nbsp; 
 
 ```
-calc_pmf(k: int, plot: bool = True)
+plot_pmf(k: int)
 ```  
-Calculate the probability mass function for a Poisson distribution and optionally plot the distribution  
+Plot the Poisson distribution with the probability mass function at k highlighted  
 > **Parameters:**  
-> k (_int_): number of successes  
-> plot (_bool, optional_): If True, return a plot of the distribution with probability mass function at k highlighted. Defaults to True.  
+> k (_int_): number of successes    
 > **Returns:**  
-> _plotly.graph_objects.Figure or float_ - Plot of the distribution with probability mass function at k highlighted (plot is True) or probability mass function at k (plot is False)
+> _plotly.graph_objects.Figure_ - Plot of the distribution with probability mass function at k highlighted  
 
 &nbsp; 
 
 ```
-calc_cum_p(k: int, plot: bool = True)
+plot_cum_p(k: int)
 ```  
-Calculate the cumulative probability for a Poisson distribution and optionally plot the distribution  
+Plot the poisson distribution with the cumulative probability at k highlighted    
 > **Parameters:**  
 > k (_int_): number of successes  
-> plot (_bool, optional)_: If True, return a plot of the distribution with cumulative probability at k highlighted. Defaults to True.  
 > **Returns:**  
-> _plotly.graph_objects.Figure or float_ - Plot of the distribution with cumulative probability at k highlighted (plot is True) or cumulative probability at k (plot is False) 
+> _plotly.graph_objects.Figure_ - Plot of the distribution with cumulative probability at k highlighted  
 
 &nbsp; 
 
@@ -118,26 +114,24 @@ Plot the probability distribution for a normal distribution
 &nbsp; 
 
 ```
-calc_pdf(x: float, plot: bool = True)
+plot_pdf(x: float)
 ```  
-Calculate the probability density function for a normal distribution and optionally plot the distribution    
+Plot the normal distribution with probability density function at x highlighted    
 > **Parameters:**  
-> x (_float_): value of x   
-> plot (_bool, optional_): If True, return a plot of the distribution with probability density function at k highlighted. Defaults to True.  
+> x (_float_): value of x     
 > **Returns:**  
-> _plotly.graph_objects.Figure or float_ - Plot of the distribution with probability density function at x highlighted (plot is True) or probability mass function at x (plot is False)
+> _plotly.graph_objects.Figure_ - Plot of the distribution with probability density function at x highlighted  
 
 &nbsp; 
 
 ```
-calc_cum_p(x: float, plot: bool = True)
+plot_cum_p(x: float)
 ```  
-Calculate the cumulative probability for a normal distribution and optionally plot the distribution  
+Plot the normal distribution with cumulative probability at x highlighted   
 > **Parameters:**  
-> x (_float_): value of x   
-> plot (_bool, optional)_: If True, return a plot of the distribution with cumulative probability at x highlighted. Defaults to True.  
+> x (_float_): value of x     
 > **Returns:**  
-> _plotly.graph_objects.Figure or float_ - Plot of the distribution with cumulative probability at x highlighted (plot is True) or cumulative probability at x (plot is False)  
+> _plotly.graph_objects.Figure_ - Plot of the distribution with cumulative probability at x highlighted  
 
 &nbsp; 
 
@@ -164,23 +158,21 @@ Plot the probability distribution for a Student's t-distribution
 &nbsp; 
 
 ```
-calc_pdf(x: float, plot: bool = True)
+plot_pdf(x: float)
 ```  
-Calculate the probability density function for a Student's t-distribution and optionally plot the distribution    
+Plot the Student's t distribution with probability density function at x highlighted    
 > **Parameters:**  
 > x (_float_): value of x   
-> plot (_bool, optional_): If True, return a plot of the distribution with probability density function at x highlighted. Defaults to True.  
 > **Returns:**  
-> _plotly.graph_objects.Figure or float_ - Plot of the distribution with probability density function at x highlighted (plot is True) or probability mass function at x (plot is False)
+> _plotly.graph_objects.Figure_ - Plot of the distribution with probability density function at x highlighted
 
 &nbsp; 
 
 ```
-calc_cum_p(x: float, plot: bool = True)
+plot_cum_p(x: float)
 ```  
-Calculate the cumulative probability for a Student's t-distribution and optionally plot the distribution  
+Plot the Student's t distribution with cumulative probability at x highlighted   
 > **Parameters:**  
 > x (_float_): value of x 
-> plot (_bool, optional)_: If True, return a plot of the distribution with cumulative probability at x highlighted. Defaults to True.  
 > **Returns:**  
-> _plotly.graph_objects.Figure or float_ - Plot of the distribution with cumulative probability at x highlighted (plot is True) or cumulative probability at x (plot is False)  
+> _plotly.graph_objects.Figure_ - Plot of the distribution with cumulative probability at x highlighted  
