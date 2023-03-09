@@ -14,5 +14,5 @@ binom.calc_cum_p(k=12)
 ```
 <img src="https://github.com/supertypeai/stats_visual/blob/master/images/binomial_cum_p.png" alt="drawing" width="800"/>
 
-## Demo notebook
+## Demo Notebook
 https://colab.research.google.com/drive/1ulY7fWKu-n8gMntwvZZxZMoBTY_8pEKA?usp=sharing
