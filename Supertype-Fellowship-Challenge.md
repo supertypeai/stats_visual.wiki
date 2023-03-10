@@ -12,7 +12,7 @@ To successfully complete this Challenge and obtain the corresponding badges, you
 Here are some ideas that can improve the capability of the distribution module:  
 * Implement a new class of distribution (e.g. Geometric or Chi-square distribution). Please refer to the existing classes, depending on whether the new class is a discrete or continuous distribution, as they would have similar implementations. You don't have to implement all of the methods for the new class, but please pay attention to the order of implementation as there are dependencies between methods. E.g. to make a new class of Geometric distribution, we would start by implementing `__init__`, `_calc_x_limit`, and `_calc_pmf` as these methods are necessary to successfully initiate the new class. Next, we would define the properties by using the `@property` decorator along with the `setter` method. After that, we would continue with implementing `plot_dist`, `plot_pmf`, `_calc_cum_p`, and `plot_cum_p` in the corresponding order.
 
-```
+```python
 class GeometricDist(_DiscreteDist):
     def __init__(self, p: float):
         # initiate the class, depends on _calc_x_limit and _calc_pmf
@@ -62,12 +62,20 @@ class GeometricDist(_DiscreteDist):
 ```
 
 * Improve the current method of the existing classes or implement a new method for them. Some examples include calculating the right-tailed cumulative probability, P(X > x), or calculating the cumulative probability between two points, P(x1 < X < x2). Ideally, the preferred implementation for the new method (or modification to the current method) would be in the parent class (`_DiscreteDist or _ContinuousDist`), so that the new method can be inherited by all of the child classes. However, if you are unable to implement the new method in the parent class, it is acceptable to first implement the new method in one of the child classes as we (the community) can refactor the code afterward. Below is an example of a code template to implement right-tailed cumulative probability for `_DiscreteDist` by modifying the current `plot_cum_p` method.
-```
+```python
 class _DiscreteDist:
 
     .....
 
     def plot_cum_p(self, k: int, add_title: str, left_tailed: bool):
+        """Plot the distribution with the cumulative probability at k highlighted
+        Args:
+            k (int): number of successes
+            add_title (str): text to be appended to the existing plot title
+            left_tailed (bool): calculate the left-tailed cumulative probability if True, calculate the right-tailed cumulative probability if False
+        Returns:
+            plotly.graph_objects.Figure: plot of the distribution with cumulative probability at k highlighted
+        """
         # Plot the distribution
         fig = self.plot_dist()
         if left_tailed == True:
