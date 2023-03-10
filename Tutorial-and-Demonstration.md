@@ -1,17 +1,17 @@
 ## Installation
-```
+```python
 !pip install stats-visual
 ```
 
 ## Requirements
-```
+```python
 numpy 
 plotly  
 scipy  
 ```
 
 ## Example Usage  
-```
+```python
 from stats_visual import distribution
 binom = distribution.BinomialDist(n=20, p=0.45)
 binom.plot_cum_p(k=12)
