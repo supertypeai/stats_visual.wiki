@@ -61,7 +61,7 @@ class GeometricDist(_DiscreteDist):
 
 ```
 
-* Improve the current method of the existing classes or implement a new method for them. Some examples include calculating the right-tailed cumulative probability, P(X > x), or calculating the cumulative probability between two points, P(x1 < X < x2). Ideally, the preferred implementation for the new method (or modification to the current method) would be in the parent class (`_DiscreteDist or _ContinuousDist`), so that the new method can be inherited by all of the child classes. However, if you are unable to implement the new method in the parent class, it is acceptable to first implement the new method in one of the child classes as we (the community) can refactor the code afterward. Below is an example of a code template to implement right-tailed cumulative probability for _DiscreteDist by modifying the current `plot_cum_p` method.
+* Improve the current method of the existing classes or implement a new method for them. Some examples include calculating the right-tailed cumulative probability, P(X > x), or calculating the cumulative probability between two points, P(x1 < X < x2). Ideally, the preferred implementation for the new method (or modification to the current method) would be in the parent class (`_DiscreteDist or _ContinuousDist`), so that the new method can be inherited by all of the child classes. However, if you are unable to implement the new method in the parent class, it is acceptable to first implement the new method in one of the child classes as we (the community) can refactor the code afterward. Below is an example of a code template to implement right-tailed cumulative probability for `_DiscreteDist` by modifying the current `plot_cum_p` method.
 ```
 class _DiscreteDist:
 
