@@ -10,7 +10,7 @@ To successfully complete this Challenge and obtain the corresponding badges, you
 * Fix a bug within the current implementation
 
 Here are some ideas that can improve the capability of the distribution module:  
-* Implement a new class of distribution (e.g. Geometric or Chi-square distribution). Please refer to the existing classes, depending on whether the new class is a discrete or continuous distribution, as they would have similar implementations. You don't have to implement all of the methods for the new class, but please pay attention to the order of methods implementation, as there are dependencies between methods. E.g. to make a new class of Geometric distribution, we can start by implementing `__init__`, `_calc_x_limit`, and `_calc_pmf` as these methods are necessary to successfully initiate the new class. Next, we can define the properties by using the `@property` decorator along with the `setter` method. After that, we can continue with implementing `plot_dist`, `plot_pmf`, `_calc_cum_p`, and `plot_cum_p` in the corresponding order.
+* Implement a new class of distribution (e.g. Geometric or Chi-square distribution). Please refer to the existing classes, depending on whether the new class is a discrete or continuous distribution, as they would have similar implementations. You don't have to implement all of the methods for the new class, but please pay attention to the order of implementation as there are dependencies between methods. E.g. to make a new class of Geometric distribution, we would start by implementing `__init__`, `_calc_x_limit`, and `_calc_pmf` as these methods are necessary to successfully initiate the new class. Next, we would define the properties by using the `@property` decorator along with the `setter` method. After that, we would continue with implementing `plot_dist`, `plot_pmf`, `_calc_cum_p`, and `plot_cum_p` in the corresponding order.
 
 ```
 class GeometricDist(_DiscreteDist):
@@ -61,7 +61,28 @@ class GeometricDist(_DiscreteDist):
 
 ```
 
-* Implement a new method to the existing classes such as calculating the right-tailed cumulative probability, P(X > x), or calculating the cumulative probability between two points, P(x<sub>1</sub> < X < x<sub>2</sub>). Ideally, the preferred implementation for the new method would be in the parent class (`_DiscreteDist` or `_ContinuousDist`), so that the new method can be inherited by all of the child classes. However, if you are unable to implement the new method in the parent class, it is acceptable to first implement the new method in one of the child classes as we (the community) can refactor the code afterward.
+* Improve the current method of the existing classes or implement a new method for them. Some examples include calculating the right-tailed cumulative probability, P(X > x), or calculating the cumulative probability between two points, P(x1 < X < x2). Ideally, the preferred implementation for the new method (or modification to the current method) would be in the parent class (`_DiscreteDist or _ContinuousDist`), so that the new method can be inherited by all of the child classes. However, if you are unable to implement the new method in the parent class, it is acceptable to first implement the new method in one of the child classes as we (the community) can refactor the code afterward. Below is an example of a code template to implement right-tailed cumulative probability for _DiscreteDist by modifying the current `plot_cum_p` method.
+```
+class _DiscreteDist:
+
+    .....
+
+    def plot_cum_p(self, k: int, add_title: str, left_tailed: bool):
+        # Plot the distribution
+        fig = self.plot_dist()
+        if left_tailed == True:
+            # Highlight the left-tailed cumulative probability at k by assigning orange color to the first k-th bars
+            k_index = np.where(self._x_vals <= k)[0]
+            colors = np.array(["#1F77B4"] * self._x_vals.shape[0])
+            colors[k_index] = ["#FF7F0E"]
+            fig.data[0].marker.color = colors
+        elif left_tailed == False:
+            # Implementation of right-tailed cumulative probability
+            pass
+        # Edit the plot title
+        fig.layout.title.text += add_title
+        return fig
+```
 
 Note: Please create an issue first before starting any work to avoid working on a duplicated task and get some guidance from your mentor. If necessary, you can request a specific task from your mentor.
 
