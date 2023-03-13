@@ -1,6 +1,6 @@
 > This Wiki page contains instructions specific to members of Supertype Fellowship.
 
-## [Supertype Fellowship's](https://fellowship.supertype.ai/) ___ Challenge
+## [Supertype Fellowship's](https://fellowship.supertype.ai/) Statistical Plotting with Plotly Challenge
   
 The objective of this challenge is to apply various skills such as object-oriented programming (OOP), visualization, statistics, and code documentation. OOP is important as many of the Python data science/ machine libraries are written using the OOP approach. Visualization and statistics are indispensable skills for anyone interested in working with data. Code documentation is essential to ensure that other developers or users can understand your code. By completing this challenge, you will have made a valuable contribution to an open-source project!
 
@@ -95,8 +95,19 @@ class _DiscreteDist:
 Note: Please create an issue first before starting any work to avoid working on a duplicated task and get some guidance from your mentor. If necessary, you can request a specific task from your mentor.
 
 ## Additional Resources
-The following resources might help you to complete the challenge:
+Notebooks:
+* [Guide specific to this challenge](https://colab.research.google.com/drive/1tiBtuEqFm0lXPfX7XCGfHm0fYCInYzTS?usp=sharing) (covers Numpy, Scipy, and Plotly functions used in the `stats_visual` package)
+
+Videos:
+* [Python OOP Intoduction by Samuel Chan](https://youtu.be/pvxj9bq7aW0)
+* [Python OOP Introduction (Part 2) by Samuel Chan](https://youtu.be/zHJJy14vAfY)
+* [Plotly Tutorial 2023
+ by Derek Banas](https://www.youtube.com/watch?v=GGL6U0k8WYA)
+
+Readings:
 * [Python OOP tutorial by Programiz](https://www.programiz.com/python-programming) (under Object & Class section)
-* [Plotly documentation](https://plotly.com/python/)
-* [Statistical distributions available on Scipy](https://docs.scipy.org/doc/scipy/reference/stats.html#probability-distributions)
-* [Statskingdom distribution calculator](https://www.statskingdom.com/distribution-calculator.html) (similar project implemented on a website)
+* [Exploring The Different Types Of Probability Distribution Function! by Analytics Vidhya](https://www.analyticsvidhya.com/blog/2021/07/probability-types-of-probability-distribution-functions/)
+* [List of statistical distributions available on Scipy](https://docs.scipy.org/doc/scipy/reference/stats.html#probability-distributions) (if you want to implement a new class, you can refer to this list)
+
+Similar projects:
+* [Statskingdom distribution calculator](https://www.statskingdom.com/distribution-calculator.html)
